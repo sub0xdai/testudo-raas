@@ -22,3 +22,4 @@ Built for edge deployment via distroless containers.
 podman build -t testudo-raas:latest .
 podman run -p 50051:50051 testudo-raas:latest
 ```
+MIT
